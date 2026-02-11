@@ -48,9 +48,23 @@
               "icon": "lucide-file",
               "title": "Tutorial"
             }
+          },
+          {
+            "id": "fd5840709090185e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "test.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "test"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -202,10 +216,12 @@
       "obsidian-textgenerator-plugin:Text Generator: Templates Packages Manager": false
     }
   },
-  "active": "1407321cb16a5d91",
+  "active": "fd5840709090185e",
   "lastOpenFiles": [
-    "01_Quantum_Materials/Untitled 1.md",
+    "Quantum everyone.md",
+    "test.md",
     "01_Quantum_Materials/Tutorial.md",
+    "01_Quantum_Materials/Untitled 1.md",
     "Untitled 1.md",
     "01_Quantum_Materials/00_Tutorial_1.md",
     "01_Quantum_Materials/QM_tutorial_1.md",
@@ -215,7 +231,6 @@
     "Untitled.base",
     "COMSOL.md",
     "Fermi level.md",
-    "Quantum everyone.md",
     "Untitled 1.base",
     "Untitled 2.base",
     "Untitled 3.base",
