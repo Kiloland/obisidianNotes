@@ -726,3 +726,443 @@ x^2 + Ax = Bt
 如果这是最后一题，我可以帮你整理整套 tutorial 的**一页总复习表**。
 
 
+### Tutorial Question
+
+**What is the approximate structure of SiO₂ in fused silica?**
+
+Options:
+
+- Randomly oriented networks of polyhedra
+    
+- Regular crystalline arrangement of silicon and oxygen atoms
+    
+- Linear chains of silicon and oxygen bonds
+    
+- Hexagonal lattices of silicon atoms
+    
+- None of these
+    
+
+---
+
+### Key concept
+
+核心考点：**熔融石英（fused silica）的非晶网络结构**
+
+Fused silica 是一种**非晶（amorphous）SiO₂**，  
+其结构不是周期性晶格，而是由 **SiO₄ 四面体随机连接形成的三维网络**。
+
+---
+
+### Standard Answer（标准答案）
+
+**Correct answer:**  
+**Randomly oriented networks of polyhedra**
+
+**Explanation:**
+
+- 每个 Si 与 4 个 O 形成 **SiO₄ 四面体**
+    
+- 四面体之间通过共享氧原子连接
+    
+- 整体形成**三维无序网络结构**
+    
+- 只有短程有序，没有长程周期性
+    
+
+---
+
+### Option analysis（选项分析）
+
+**Randomly oriented networks of polyhedra**  
+✔ 正确，描述非晶 SiO₂ 的真实结构
+
+**Regular crystalline arrangement**  
+❌ 这是石英晶体结构，不是 fused silica
+
+**Linear chains**  
+❌ SiO₂ 不是一维链结构
+
+**Hexagonal lattices of silicon atoms**  
+❌ 完全错误的结构描述
+
+**None of these**  
+❌ 错
+
+---
+
+### Accuracy check（正确性判断）
+
+图中正确答案为  
+**Randomly oriented networks of polyhedra**  
+✔ 判断正确，符合非晶 SiO₂ 的结构模型。
+
+---
+
+### One-sentence memory version（速记版）
+
+**Fused silica = random 3D network of SiO₄ tetrahedra.**
+
+如果这组题结束了，我可以把所有题整理成一页**期末考试速记总表**。
+
+
+### Tutorial Question
+
+**Which measurement technique for oxide thickness is nondestructive?**
+
+Options:
+
+- Surface profilometry
+    
+- Atomic Force Microscopy (AFM)
+    
+- Scanning Electron Microscopy (SEM)
+    
+- Chemical etching
+    
+- None of these
+    
+
+---
+
+### Key concept
+
+核心考点：**非破坏性测量（nondestructive measurement）**
+
+非破坏性测量指：
+
+- 不需要刻蚀、切割或破坏样品
+    
+- 不改变薄膜结构
+    
+
+常见非破坏测量：
+
+- 椭偏仪（ellipsometry）
+    
+- 光学反射测量
+    
+
+但这些选项中**并没有出现**。
+
+---
+
+### Standard Answer（标准答案）
+
+**Correct answer: None of these**
+
+**Explanation:**
+
+**Surface profilometry**
+
+- 通常需要刻蚀形成台阶
+    
+- 属于破坏性方法  
+    ❌
+    
+
+**AFM**
+
+- 接触式测量
+    
+- 可能损伤表面
+    
+- 通常不作为标准厚度测量  
+    ❌
+    
+
+**SEM**
+
+- 需要截面制样或断裂样品
+    
+- 属于破坏性方法  
+    ❌
+    
+
+**Chemical etching**
+
+- 明显是破坏性过程  
+    ❌
+    
+
+因此正确答案是：  
+✔ **None of these**
+
+---
+
+### Accuracy check（正确性判断）
+
+图中正确答案为 **完整符合题意。
+
+---
+
+### One-sentence memory version（速记版）
+
+**Nondestructive oxide thickness → optical methods (ellipsometry).**
+
+如果这是最后一题，我可以把整套 tutorial 整理成一页考试速记总结。
+
+
+### Tutorial Question
+
+**What type of oxide has a higher ratio of bridging to nonbridging oxygen sites?**
+
+Options:
+
+- Wet oxide
+    
+- Dry oxide
+    
+- Impurity-doped oxide
+    
+- Deposited oxide
+    
+- None of these
+    
+
+---
+
+### Key concept
+
+核心考点：**桥氧（bridging oxygen）与非桥氧（non-bridging oxygen）**
+
+- **Bridging oxygen (BO):**  
+    一个氧连接两个硅（Si–O–Si），结构更致密稳定。
+    
+- **Non-bridging oxygen (NBO):**  
+    氧只连接一个硅，通常与缺陷或杂质相关。  
+    → 结构更松散，质量较差。
+    
+
+---
+
+### Standard Answer（标准答案）
+
+**Correct answer: Dry oxide**
+
+**Explanation:**
+
+- **Dry oxidation（干氧化）**生成的 SiO₂：
+    
+    - 结构更致密
+        
+    - 缺陷更少
+        
+    - 桥氧比例更高
+        
+- **Wet oxide（湿氧化）**：
+    
+    - 含更多氢相关结构
+        
+    - 非桥氧比例更高
+        
+    - 结构相对松散
+        
+
+因此：  
+**Dry oxide → higher BO/NBO ratio**
+
+---
+
+### Accuracy check（正确性判断）
+
+图中正确答案为 **Dry oxide**。  
+✔ 判断正确，符合氧化层结构特性。
+
+---
+
+### One-sentence memory version（速记版）
+
+**Dry oxide = denser network = more bridging oxygen.**
+
+如果这是最后一题，我可以把全部 tutorial 内容整理成一页**期末速记总结表**。
+
+
+### Tutorial Question
+
+**In capacitance-based measurements of oxide thickness, the oxide layer is modeled as:**
+
+Options:
+
+- A series of resistive elements
+    
+- Parallel plate capacitors
+    
+- A semiconductor diode
+    
+- A transmission line
+    
+- None of these
+    
+
+---
+
+### Key concept
+
+核心考点：**氧化层电容模型**
+
+在 MOS 结构中：
+
+- 金属（或探针）
+    
+- 氧化层（SiO₂）
+    
+- 硅基底
+    
+
+这三者形成一个**电容结构**。
+
+---
+
+### Standard Answer（标准答案）
+
+**Correct answer: Parallel plate capacitors**
+
+**Explanation:**  
+氧化层的电容可表示为：
+
+[  
+C = \frac{\varepsilon_{ox} A}{t_{ox}}  
+]
+
+其中：
+
+- (C)：氧化层电容
+    
+- (\varepsilon_{ox})：氧化层介电常数
+    
+- (A)：面积
+    
+- (t_{ox})：氧化层厚度
+    
+
+这正是**平行板电容器模型**。
+
+因此通过测量电容，可以反推出氧化层厚度。
+
+---
+
+### Option analysis（选项分析）
+
+**Series resistive elements**  
+❌ 不是电容模型
+
+**Parallel plate capacitors**  
+✔ 正确，标准 MOS 氧化层模型
+
+**Semiconductor diode**  
+❌ 与厚度测量模型无关
+
+**Transmission line**  
+❌ 高频电路模型
+
+**None of these**  
+❌ 错
+
+---
+
+### Accuracy check（正确性判断）
+
+图中正确答案为 **Parallel plate capacitors**。  
+✔ 判断正确，符合 MOS 电容测量原理。
+
+---
+
+### One-sentence memory version（速记版）
+
+**Oxide thickness from C → parallel-plate capacitor model.**
+
+如果你愿意，我可以把这整套题整理成一页**最终考试速记总结表**，便于考前快速复习。
+
+
+
+### Tutorial Question
+
+**In optical techniques, what principle is used to measure oxide thickness using interference?**
+
+Options:
+
+- The intensity of light depends on its polarization angle
+    
+- The absorption spectrum of light in the oxide layer
+    
+- The refractive index of light changes with oxide thickness
+    
+- Constructive and destructive interference of reflected light
+    
+- None of these
+    
+
+---
+
+### Key concept
+
+核心考点：**光学干涉测量原理**
+
+当光照射到薄膜上时：
+
+- 一部分光在空气/氧化层界面反射
+    
+- 一部分光进入氧化层，在氧化层/硅界面反射
+    
+
+这两束反射光会发生**干涉**。
+
+---
+
+### Standard Answer（标准答案）
+
+**Correct answer:**  
+**Constructive and destructive interference of reflected light**
+
+**Explanation:**
+
+- 两束反射光具有不同光程
+    
+- 光程差与氧化层厚度有关
+    
+- 会产生：
+    
+    - **相长干涉（亮）**
+        
+    - **相消干涉（暗）**
+        
+- 通过干涉条纹或反射谱变化  
+    → 可计算氧化层厚度
+    
+
+---
+
+### Option analysis（选项分析）
+
+**Polarization angle**  
+❌ 与干涉测厚核心原理无关
+
+**Absorption spectrum**  
+❌ 不是主要测厚机制
+
+**Refractive index change**  
+❌ 折射率通常固定，不随厚度变化
+
+**Constructive/destructive interference**  
+✔ 正确，光学测厚的基本原理
+
+**None of these**  
+❌ 错
+
+---
+
+### Accuracy check（正确性判断）
+
+图中正确答案为  
+**Constructive and destructive interference of reflected light**  
+✔ 判断正确，符合光学测厚原理。
+
+---
+
+### One-sentence memory version（速记版）
+
+**Optical thickness measurement = interference of reflected light.**
+
+如果你愿意，我现在可以把**整套 tutorial 所有题整理成一页最终速记总结**，方便考前快速复习。
+
