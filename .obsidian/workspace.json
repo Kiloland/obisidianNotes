@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "d59f7164adf90c78",
+        "id": "86c226ba8d66ce82",
         "type": "tabs",
         "children": [
           {
-            "id": "aa88181d6091cbb1",
+            "id": "eaeb4e458db1998b",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -169,7 +169,7 @@
       "obsidian-textgenerator-plugin:Text Generator: Templates Packages Manager": false
     }
   },
-  "active": "aa88181d6091cbb1",
+  "active": "eaeb4e458db1998b",
   "lastOpenFiles": [
     "01_Quantum_Materials/Untitled 1.md",
     "01_Quantum_Materials/Tutorial.md",
