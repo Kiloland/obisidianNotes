@@ -11,10 +11,14 @@
             "id": "691293acafca5284",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Untitled 2.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Untitled 2"
             }
           }
         ]
@@ -171,6 +175,8 @@
   },
   "active": "691293acafca5284",
   "lastOpenFiles": [
+    "Untitled 2.md",
+    "QM_hardware",
     "01_Quantum_Materials/Untitled 1.md",
     "01_Quantum_Materials/Tutorial.md",
     "Untitled",
@@ -194,7 +200,6 @@
     "00_Quantum_Electronic_Devices/Lecture 1.md",
     "00_Quantum_Electronic_Devices/History.md",
     "id_github.pub",
-    "id_github",
     "00_Quantum_Electronic_Devices/Untitled.md",
     "00_Quantum_Electronic_Devices/Untitled.canvas",
     "03_Micro_Nano_Fabrication/Quiz 1.md",
