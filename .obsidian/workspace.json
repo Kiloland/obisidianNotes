@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "907c0c34214a0989",
+        "id": "23ade2f6e83edb99",
         "type": "tabs",
         "children": [
           {
-            "id": "a6ab85f28a3a7f3c",
+            "id": "02ced01b545957e1",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -169,7 +169,7 @@
       "obsidian-textgenerator-plugin:Text Generator: Templates Packages Manager": false
     }
   },
-  "active": "a6ab85f28a3a7f3c",
+  "active": "02ced01b545957e1",
   "lastOpenFiles": [
     "Untitled 2.md",
     "QM_hardware",
